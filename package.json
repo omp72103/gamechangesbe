@@ -1,0 +1,45 @@
+{
+  "name": "number-game-backend",
+  "version": "1.0.0",
+  "description": "Backend for Number Game App with User and Admin system",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "production": "node server-production.js",
+    "dev-production": "nodemon server-production.js",
+    "test": "node test-production-apis.js",
+    "setup-production": "node scripts/setup-production-data.js",
+    "seed-numbers": "node scripts/seedGameNumbers.js"
+  },
+  "keywords": [
+    "number-game",
+    "nodejs",
+    "mongodb",
+    "jwt",
+    "express"
+  ],
+  "author": "GAME999",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "express-validator": "^7.0.1",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "moment-timezone": "^0.6.0",
+    "mongoose": "^8.0.3",
+    "morgan": "^1.10.0",
+    "multer": "^2.0.2",
+    "node-cron": "^3.0.3",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
