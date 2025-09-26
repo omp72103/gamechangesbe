@@ -4,11 +4,15 @@ const mongoose = require("mongoose");
 const cors = require("cors");
 const jwt = require("jsonwebtoken");
 const bcrypt = require("bcryptjs");
+require("dotenv").config();
 
 const app = express();
-const PORT = 5000;
+const PORT = process.env.PORT ? parseInt(process.env.PORT, 10) : 5000;
 const JWT_SECRET = "working-jwt-secret-key-2024";
-const MONGODB_URI = "mongodb://localhost:27017/numbergame";
+const MONGODB_URI =
+  process.env.MONGODB_URI ||
+  process.env.MONGODB_LOCAL ||
+  "mongodb://localhost:27017/numbergame";
 
 console.log("🚀 Starting WORKING Server on port", PORT);
 
